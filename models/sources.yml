@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: DEMO
+    description: "Demo data source for analysis."
+    database: DEMO  # Specify the source database
+    schema: DEMO_SCHEMA  # Specify the source schema
+    tables:
+      - name: BIKE
+        description: "Table containing bike data"
